@@ -1,7 +1,7 @@
 Here we document the initial design requirements.  The goal is to get a minimal functional product using good design principles, whose function can be elaborated later in a process driven by issues that get resolved by commits.  With this process everybody sees what the goal is and how things progress.
 
 Rayon's inputs are:
-1. A knowledge multigraph (output by MetagraphML) structured as a tabular file of nodes and edges. The working example contains 57K nodes consisting of graphs of (in order of decreasing frequency), 31K MetapathML terms, 28K GO terms, 20K proteins, 16K InterPro terms, 2.2K Reactome terms, and 335 KEGG pathways.  Some 6.3M edges connect those nodes.
+1. A knowledge multigraph (output by MetapathML) structured as a tabular file of nodes and edges. The working example contains 57K nodes consisting of graphs of (in order of decreasing frequency), 31K MetapathML terms, 28K GO terms, 20K proteins, 16K InterPro terms, 2.2K Reactome terms, and 335 KEGG pathways.  Some 6.3M edges connect those nodes.
 2. Metadata for the knowledge multigraph.
 3. Metadata for a condition of interest.
 4. A list of proteins positively associated with a condition of interest.
